@@ -1,0 +1,19 @@
+[project]
+name = "first-sql-program"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "werzl",email = "adam@houseofhewitt.co.uk"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mysql-connector-python (>=9.6.0,<10.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "first_sql_program", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
