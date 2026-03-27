@@ -1,0 +1,18 @@
+[project]
+name = "string-to-html"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "werzl",email = "adam@houseofhewitt.co.uk"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "string_to_html", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
